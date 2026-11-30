@@ -16,7 +16,7 @@ scenario: [its steps, the measurements it bought, what it submitted, and the
 hidden truth].
 
 > These pages reveal the hidden truth of each scenario. They are for analysis
-> and must not be given to agents being evaluated.
+> and must not be given to agents being evaluated without permission.
 
 ## What is here
 
@@ -27,15 +27,26 @@ hidden truth].
 | Calibration | Is the thermal model wrong, is a sensor wrong, both, or neither? |
 | Monitoring | Is this battery cell aging abnormally, by which mechanism, since when? |
 
-[Which agents are shown, how many trajectories per task, and how the folders
-are organised.]
+| Agent | Model |
+|---|---|
+| GPT Sol | gpt-6.1-sol |
+| Claude Opus | Opus 5.5 |
+| GLM | GLM-5.3 |
+| DeepSeek | DeepSeek-V4.1-Flash |
+
+Pages are organised by task: `Calibration/`, `Diagnosis/`, `Discovery/` and
+`Monitoring/`. Start from the site's home page to browse them.
 
 ## Links
 
 - Site: https://sage-ai-group.github.io/TwoWorlds-trajectories/
 - Benchmark code: https://github.com/sage-ai-group/TwoWorlds
-- Paper: [link when available]
-- Contact: [name and email]
+
+## Contact
+
+- **Lead Researcher:** Vikrant Bhati (vikrant@vt.edu, bhati.vikrant@outlook.com)
+- **Lead Advisor:** Dr. Ming Jin (jinming@vt.edu)
+- **Collaborator:** Kevin Talty (ktalty@vt.edu)
 
 ## License
 
